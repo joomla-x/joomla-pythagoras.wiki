@@ -13,8 +13,3 @@ increase performance on large sites.
 
 [Martin Fowler: CQRS](http://martinfowler.com/bliki/CQRS.html)
 
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding CQRS.*
-
-@2015-09-05 05:05

@@ -12,8 +12,3 @@ JForm provides a template independent gateway to data structures. Supporting lis
 views in addition to the forms will reveal the real power of the concept. Allowing other file 
 formats for the definition input will enhance flexibility. 
 
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding general development questions.*
-
-@2015-09-05 05:05

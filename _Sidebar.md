@@ -10,7 +10,6 @@ Development
 
 Architecture
 
-  - [General](Architecture)
   - [Universal Content Model (UCM)](Content)
   - [Command Query Responsibility Segregation (CQRS)](CQRS)
   - [Database Abstraction Layer (DBAL)](DBAL)
@@ -22,11 +21,6 @@ Architecture
   - [Model-View-Controller (MVC)](MVC)
   - [Orthogonal Component Structure (OCS)](Orthogonal)
   - [Routing](Routing)
-  - [Access Control Lists (ACL)](ACL)
-  - [Events](Events)
-  - [Input](Input)
-  - [Libraries](Libraries)
-  - [Renderer](Renderer)
   
 Features
 

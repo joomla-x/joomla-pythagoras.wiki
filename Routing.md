@@ -23,8 +23,3 @@ components in the CMS and therefore all routing should call the component helper
   - [Hannes' router](https://github.com/Hackwar/joomla-cms/tree/jrouter) 
   - [Framework router](https://github.com/joomla-framework/router) 
 
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding the router.*
-
-@2015-09-05 05:05

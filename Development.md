@@ -23,11 +23,3 @@ Affects the components (model) and not so much the system as a whole.
 It should be possible to use the same user interface as in J3 (the paradigm change under the 
 hood), so current users do not get distracted. 
 
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding general development questions.*
-
-Andrew Eddie shared a link
-> I also started this as a thought experiment [https://github.com/icarus/test-driven-joomla](https://github.com/icarus/test-driven-joomla)
-
-@2015-09-05 05:05

@@ -27,8 +27,3 @@ follow­ups. It is up to the site builder to decide ​which commenting system t
   - Drupal is dealing with composer for D8 between core and third party and how it all affects distro, site management, etc.​
   ​  [drupal.org](https://www.drupal.org/node/2002304​)  has some useful resources.
  
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding installation.*
-
-@2015-09-05 05:05

@@ -25,14 +25,3 @@ versioning instead. Event sourcing is a design supporting change.
 
   - [Broadway](https://github.com/qandidate­labs/broadway)
    
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding dependency injection container questions.*
-
-Niels Braczek
->> "Why did you leave Event Sourcing out at the summary in Pythagoras?"
->
-> Because there are no decisions about it but to look at a PoC. I see the value of Event Sourcing in a couple of environments, but not necessarily in a CMS, where one is mostly interested in the current state and nearly never in how one got there.
-> And, since now there is discussion about it, it of course will get its own page. 
-
-@2015-09-05 05:05

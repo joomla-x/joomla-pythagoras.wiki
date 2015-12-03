@@ -23,8 +23,3 @@ does not worsen things, it is the way to go.
   - [Content structure](http://nibralab.github.io/joomla-architecture/content-structure.html) 
   - [PoC for Renderer](https://github.com/nibralab/joomla-architecture/blob/master/poc/dynamic-renderer.php) 
 
-## Discussion
-
-*This is a collection of statements and comments on Glip regarding the Universal Content Model.*
-
-@2015-09-05 05:05
