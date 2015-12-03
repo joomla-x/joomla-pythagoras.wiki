@@ -7,7 +7,6 @@ This is a (not complete) list of Joomla 4 related resources on the internet.
   - [Joomla 4 Working Group](https://volunteers.joomla.org/working-groups/joomla-4-working-group)
   - [Joomla 4 Architecture Team](https://volunteers.joomla.org/working-groups/joomla-4-architecture)
   - [Joomla 4 Repository on GitHub](https://github.com/joomla-projects/joomla-pythagoras)
-  - [Decision_register.pdf](https://github.com/joomla-projects/joomla-pythagoras/files/51047/Decision_register.pdf)
 
 ## Presentations
 
@@ -15,8 +14,9 @@ This is a (not complete) list of Joomla 4 related resources on the internet.
   - [Joomla World Conference 2015: Joomla 4 Architecture](https://www.youtube.com/watch?v=Lt-LCrjbOGY) by Chris Davenport
   - [Joomla World Conference 2015: Joomla! 4 and WWW](https://www.youtube.com/watch?v=XmjFFFDktcc) by Marco Dings
 
-## Other Resources
+## Publications
 
   - [Niels Braczek: Joomla Architecture](http://nibralab.github.io/joomla-architecture)
   - [Nicholas Dionysopoulos: Joomla 4 and beyond](http://www.dionysopoulos.me/joomla-4-and-beyond-target-audience-and-a-unified-marketing-message.html)
   - [Herman Peeren: Thoughts about Joomla 4 Architecture](https://github.com/joomla-projects/joomla-pythagoras/blob/staging/discussion/attachments/Joomla4Architecture.pdf)
+  - [Niels Braczek: A First Glance at Joomla! 4](magazine.joomla.org/issues/issue-december-2015/item/2911-introducing-joomla-4)
