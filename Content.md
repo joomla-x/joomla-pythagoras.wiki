@@ -20,8 +20,8 @@ does not worsen things, it is the way to go.
 
 ## References
 
-  - [Content structure](http://nibralab.github.io/joomla­-architecture/content­-structure.html) 
-  - [PoC for Renderer](https://github.com/nibralab/joomla­-architecture/blob/master/poc/dynamic­-renderer.php) 
+  - [Content structure](http://nibralab.github.io/joomla-architecture/content-structure.html) 
+  - [PoC for Renderer](https://github.com/nibralab/joomla-architecture/blob/master/poc/dynamic-renderer.php) 
 
 ## Discussion
 
