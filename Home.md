@@ -8,36 +8,36 @@ This is the place, where we collect information about the Joomla 4 project.
 
 ### Introduction
 
-  - [A brief history](History.md)
+  - [A brief history](History)
   
 ### Development
 
-  - [Development process](Development/Development.md)
+  - [Development process](Development/Development)
 
 ### Architecture
 
-  - [General](Architecture.md)
-  - [Universal Content Model (UCM)](Architecture/Content.md)
-  - [Command Query Responsibility Segregation (CQRS)](Architecture/CQRS.md)
-  - [Database Abstraction Layer (DBAL)](Architecture/DBAL.md)
-  - [Dependency Injection (DI)](Architecture/DI.md)
-  - [Event Sourcing (ES)](Architecture/EventSourcing.md)
-  - [Filesystem Abstaction Layer](Architecture/Filesystem.md)
-  - [Installer](Architecture/Installer.md)
-  - [Data Definitions (JForms)](Architecture/JForms.md)
-  - [Model-View-Controller (MVC)](Architecture/MVC.md)
-  - [Orthogonal Component Structure (OCS)](Architecture/Orthogonal.md)
-  - [Routing](Architecture/Routing.md)
-  - [Access Control Lists (ACL)](Architecture/ACL.md)
-  - [Events](Architecture/Events.md)
-  - [Input](Architecture/Input.md)
-  - [Libraries](Architecture/Libraries.md)
-  - [Renderer](Architecture/Renderer.md)
+  - [General](Architecture)
+  - [Universal Content Model (UCM)](Architecture/Content)
+  - [Command Query Responsibility Segregation (CQRS)](Architecture/CQRS)
+  - [Database Abstraction Layer (DBAL)](Architecture/DBAL)
+  - [Dependency Injection (DI)](Architecture/DI)
+  - [Event Sourcing (ES)](Architecture/EventSourcing)
+  - [Filesystem Abstaction Layer](Architecture/Filesystem)
+  - [Installer](Architecture/Installer)
+  - [Data Definitions (JForms)](Architecture/JForms)
+  - [Model-View-Controller (MVC)](Architecture/MVC)
+  - [Orthogonal Component Structure (OCS)](Architecture/Orthogonal)
+  - [Routing](Architecture/Routing)
+  - [Access Control Lists (ACL)](Architecture/ACL)
+  - [Events](Architecture/Events)
+  - [Input](Architecture/Input)
+  - [Libraries](Architecture/Libraries)
+  - [Renderer](Architecture/Renderer)
   
 ### Features
 
-  - [Custom Fields](Features/CustomFields.md)
+  - [Custom Fields](Features/CustomFields)
   
 ### Appendix
 
-  - [Resources](Resources.md)
+  - [Resources](Resources)
