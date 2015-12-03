@@ -7,5 +7,4 @@
 This is the place, where we collect information about the Joomla 4 project.
 
   - [A brief history](History)
-  - [Architecture](Architecture)
   - [Resources](Resources)
