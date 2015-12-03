@@ -19,9 +19,9 @@ components in the CMS and therefore all routing should call the component helper
 
 ## References
 
-  - [Router PoC](https://github.com/nibralab/joomla­architecture/blob/master/poc/router.php) 
-  - [Hannes' router](https://github.com/Hackwar/joomla­cms/tree/jrouter) 
-  - [Framework router](https://github.com/joomla­framework/router) 
+  - [Router PoC](https://github.com/nibralab/joomla-architecture/blob/master/poc/router.php) 
+  - [Hannes' router](https://github.com/Hackwar/joomla-cms/tree/jrouter) 
+  - [Framework router](https://github.com/joomla-framework/router) 
 
 ## Discussion
 
