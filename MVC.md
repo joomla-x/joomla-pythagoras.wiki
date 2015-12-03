@@ -61,7 +61,7 @@ Niels Braczek
 > Also, the output is a media-agnostic object tree (Content Composite), which is handled by a renderer outside the
 > scope of the component.
 >
-> We need a [DataDescription (based on JForms)](https://github.com/joomla-projects/joomla-pythagoras/blob/staging/discussion/jforms.md),
+> We need a [DataDescription (based on JForms)](JForms),
 > containing all information needed for presentation, validation and persistence on field level.
 > I have an idea about using this for a generic data structure (kind of Data Transfer Object) That will allow us to
 > have a generic Finder, Validator, and Persistor as services (read and write are automatically separated!).
