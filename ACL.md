@@ -2,7 +2,7 @@
 
 *This is a collection of statements and comments on Glip regarding general ACL questions.*
 
-*See also [Orthogonal Component Structure](Orthogonal.md).*
+*See also [Orthogonal Component Structure](Orthogonal).*
 
 Niels Braczek
 
