@@ -2,7 +2,7 @@
 
 *This is a collection of statements and comments on Glip regarding events.*
 
-*See also [Behaviour](Events/Behaviour.md).*
+*See also [Behaviour](Behaviour).*
 
 George Wilson
 > We've been toying with this and an implementation thereof [https://github.com/wilsonge/fig-standards/blob/event-inter/proposed/event-interface.md](https://github.com/wilsonge/fig-standards/blob/event-inter/proposed/event-interface.md)
