@@ -21,9 +21,9 @@ without the model or controller even knowing about that.
 
 ## References
 
-  - [Command structure](http://nibralab.github.io/joomla­architecture/command­structure.html) 
-  - [Content negotiation](https://github.com/nibralab/joomla­architecture/blob/master/poc/renderer­factory.php)
-  - [Renderer](https://github.com/nibralab/joomla­architecture/blob/master/poc/dynamic­renderer.php) 
+  - [Command structure](http://nibralab.github.io/joomla-architecture/command-structure.html) 
+  - [Content negotiation](https://github.com/nibralab/joomla-architecture/blob/master/poc/renderer-factory.php)
+  - [Renderer](https://github.com/nibralab/joomla-architecture/blob/master/poc/dynamic-renderer.php) 
 
 ## Discussion
 
