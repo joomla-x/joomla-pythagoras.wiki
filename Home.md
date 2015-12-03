@@ -12,31 +12,31 @@ This is the place, where we collect information about the Joomla 4 project.
   
 ### Development
 
-  - [Development process](Development/Development)
+  - [Development process](Development)
 
 ### Architecture
 
   - [General](Architecture)
-  - [Universal Content Model (UCM)](Architecture/Content)
-  - [Command Query Responsibility Segregation (CQRS)](Architecture/CQRS)
-  - [Database Abstraction Layer (DBAL)](Architecture/DBAL)
-  - [Dependency Injection (DI)](Architecture/DI)
-  - [Event Sourcing (ES)](Architecture/EventSourcing)
-  - [Filesystem Abstaction Layer](Architecture/Filesystem)
-  - [Installer](Architecture/Installer)
-  - [Data Definitions (JForms)](Architecture/JForms)
-  - [Model-View-Controller (MVC)](Architecture/MVC)
-  - [Orthogonal Component Structure (OCS)](Architecture/Orthogonal)
-  - [Routing](Architecture/Routing)
-  - [Access Control Lists (ACL)](Architecture/ACL)
-  - [Events](Architecture/Events)
-  - [Input](Architecture/Input)
-  - [Libraries](Architecture/Libraries)
-  - [Renderer](Architecture/Renderer)
+  - [Universal Content Model (UCM)](Content)
+  - [Command Query Responsibility Segregation (CQRS)](CQRS)
+  - [Database Abstraction Layer (DBAL)](DBAL)
+  - [Dependency Injection (DI)](DI)
+  - [Event Sourcing (ES)](EventSourcing)
+  - [Filesystem Abstaction Layer](Filesystem)
+  - [Installer](Installer)
+  - [Data Definitions (JForms)](JForms)
+  - [Model-View-Controller (MVC)](MVC)
+  - [Orthogonal Component Structure (OCS)](Orthogonal)
+  - [Routing](Routing)
+  - [Access Control Lists (ACL)](ACL)
+  - [Events](Events)
+  - [Input](Input)
+  - [Libraries](Libraries)
+  - [Renderer](Renderer)
   
 ### Features
 
-  - [Custom Fields](Features/CustomFields)
+  - [Custom Fields](CustomFields)
   
 ### Appendix
 
