@@ -15,7 +15,7 @@ This is a (not complete) list of Joomla 4 related resources on the internet.
   - [JoomlaDay Germany 2015: Joomla 4](https://www.youtube.com/watch?v=agR3fG9vpEY) by Marco Dings and Niels Braczek
   - [Joomla World Conference 2015: Joomla 4 Architecture](https://www.youtube.com/watch?v=Lt-LCrjbOGY) by Chris Davenport
   - [Joomla World Conference 2015: Joomla! 4 and WWW](https://www.youtube.com/watch?v=XmjFFFDktcc) by Marco Dings
-  - [JoomlaDay Italy 2015](https://github.com/joomla-projects/joomla-pythagoras/files/51608/08-roland.pdf)
+  - [JoomlaDay Italy 2015: Joomla!4 - Who Why What & How](https://github.com/joomla-projects/joomla-pythagoras/files/51608/08-roland.pdf) by Roland Dalmulder
 
 ## Publications
 
