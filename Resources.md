@@ -8,6 +8,7 @@ This is a (not complete) list of Joomla 4 related resources on the internet.
   - [Joomla 4 Architecture Team](https://volunteers.joomla.org/working-groups/joomla-4-architecture)
   - [Joomla 4 Announcement](https://developer.joomla.org/news/620-joomla-4-working-group.html)
   - [Joomla 4 Repository on GitHub](https://github.com/joomla-projects/joomla-pythagoras)
+  - [Joomla 4 UX Team Announcement](https://developer.joomla.org/news/621-joomla-4-user-experience-team-announcement.html)
 
 ## Presentations
 
