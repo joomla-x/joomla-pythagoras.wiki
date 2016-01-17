@@ -22,4 +22,4 @@ This is a (not complete) list of Joomla 4 related resources on the internet.
   - [Niels Braczek: Joomla Architecture](http://nibralab.github.io/joomla-architecture)
   - [Nicholas Dionysopoulos: Joomla 4 and beyond](http://www.dionysopoulos.me/joomla-4-and-beyond-target-audience-and-a-unified-marketing-message.html)
   - [Herman Peeren: Thoughts about Joomla 4 Architecture](https://github.com/joomla-projects/joomla-pythagoras/blob/staging/discussion/attachments/Joomla4Architecture.pdf)
-  - [Niels Braczek: A First Glance at Joomla! 4](magazine.joomla.org/issues/issue-december-2015/item/2911-introducing-joomla-4)
+  - [Niels Braczek: A First Glance at Joomla! 4](magazine.joomla.org/issues/issue-december-2015/item/2911-introducing-joomla-4), German translation: [Erster Blick auf Joomla! 4](http://ausgaben.joomla-magazin.eu/ausgaben/2016-01/5-erster-blick-auf-joomla-4)
