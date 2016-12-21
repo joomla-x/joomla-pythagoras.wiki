@@ -23,5 +23,5 @@ versioning instead. Event sourcing is a design supporting change.
 
 ## References
 
-  - [Broadway](https://github.com/qandidate­labs/broadway)
+  - [Broadway](https://github.com/broadway/broadway)
    
