@@ -24,6 +24,5 @@ follow­ups. It is up to the site builder to decide ​which commenting system t
 
   - White paper by Nic about improving the Joomla Installer system: 
     [Joomla! Extensions Installer TNG.pdf](https://github.com/joomla-projects/joomla-pythagoras/files/51051/Joomla.Extensions.Installer.TNG.pdf)
-  - Drupal is dealing with composer for D8 between core and third party and how it all affects distro, site management, etc.​
-  ​  [drupal.org](https://www.drupal.org/node/2002304​)  has some useful resources.
+  - Drupal is dealing with composer for D8 between core and third party and how it all affects distro, site management, etc.​ [drupal.org](https://www.drupal.org/node/2002304)   has some useful resources.
  
