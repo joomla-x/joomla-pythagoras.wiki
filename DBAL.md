@@ -26,5 +26,5 @@ and because it has no added value.
 ## References
 
   - [Doctrine 2 DBAL Code](https://github.com/doctrine/dbal/)
-  - [Doctrine 2 DBAL Docs](http://doctrine­dbal.readthedocs.org/en/latest/)
+  - [Doctrine 2 DBAL Docs](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/)
    
